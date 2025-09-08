@@ -3,4 +3,7 @@ import { FooterComponent } from './footer/footer.component';
 
 
 
-export const routes: Routes = [{ path: '', component: FooterComponent }];
+export const routes: Routes = [
+  { path: '',
+    component: FooterComponent
+  }];

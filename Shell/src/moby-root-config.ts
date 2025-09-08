@@ -10,11 +10,14 @@ const routes = constructRoutes(microfrontendLayout);
 const applications = constructApplications({
   routes,
   loadApp({ name }) {
-    if (name === "@shell/header") {
-      return System.import("http://localhost:4201/main.js");
-    }
-    if (name === "@shell/footer") {
-      return System.import("http://localhost:4202/main.js");
+     if (name === "@org/footer") {
+        return System.import("http://localhost:4202/main.js");
+      }
+     if (name === "@org/header") {
+       return System.import("http://localhost:4201/main.js");
+     }
+    if (name === "@org/componente") {
+      return System.import("http://localhost:4300/main.js");
     }
     return import(/* webpackIgnore: true */ name);
   },
